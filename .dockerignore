@@ -1,0 +1,7 @@
+.git
+.gitignore
+screenshots/
+*.log
+README.md
+database/*
+.env

@@ -1,0 +1,33 @@
+services:
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: task-manager-app
+
+    ports:
+      - "8080:80"
+
+    environment:
+      DB_PATH: /var/www/html/database/tasks.sqlite
+
+    volumes:
+      - task_manager_data:/var/www/html/database
+
+    networks:
+      - task-network
+
+
+    restart: unless-stopped
+
+volumes:
+  task_manager_data:
+    name: task_manager_data
+
+networks:
+  task-network:
+    name: task-network
+    driver: bridge
+
