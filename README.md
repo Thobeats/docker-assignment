@@ -46,7 +46,7 @@ docker-assignment/
 Clone the repository:
 
 ```bash
-git clone https://github.com/thobeats/docker-assignment.git
+git clone https://github.com/Thobeats/docker-assignment.git
 cd docker-assignment
 ```
 
